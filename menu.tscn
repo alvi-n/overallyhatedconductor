@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c1lpn8lcp204p"]
+
+[ext_resource type="Script" uid="uid://b62kv23ebg7cw" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://o5thl8w301ym" path="res://kazuo-ota-zeKGi6UZ93w-unsplash.jpg" id="2_ouk20"]
+
+[node name="Menu" type="Control" unique_id=1569231421]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_lti8b")
+
+[node name="Background" type="TextureRect" parent="." unique_id=559674968]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_ouk20")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="PlayButton" type="Button" parent="." unique_id=699918602]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="CreditsButton" type="Button" parent="." unique_id=14389359]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="CreditsPanel" type="ColorRect" parent="." unique_id=1585184689]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="BackButton" type="Button" parent="CreditsPanel" unique_id=1858597265]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="CreditsLabel" type="Label" parent="CreditsPanel" unique_id=630257198]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

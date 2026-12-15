@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bpwcfqu7lp4s3"]
+
+[ext_resource type="Script" uid="uid://mjvnh7pcwyka" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Script" uid="uid://d4b6nco8tbn4f" path="res://baton.gd" id="2_0xm2m"]
+[ext_resource type="AudioStream" uid="uid://c1h2ernlgwkci" path="res://Russian Dance - Tchaikovsky Nutcracker Suite [COPYRIGHT FREE].mp3" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://bktap3mvxy0ax" path="res://8730.jpg" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://d0ea7ochf4oui" path="res://baton-pickboy-180-mh-w-maple-shaft.png" id="4_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=416368059]
+script = ExtResource("1_h2yge")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1568976251]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -143.0
+offset_top = -12.0
+offset_right = 1303.0
+offset_bottom = 848.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_1bvp3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Baton" type="Node2D" parent="." unique_id=914193758]
+script = ExtResource("2_0xm2m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Baton" unique_id=210397092]
+position = Vector2(1048.9999, 572)
+scale = Vector2(0.6825, 0.7602041)
+texture = ExtResource("4_lquwl")
+
+[node name="Handle" type="Marker2D" parent="Baton" unique_id=968766308]
+position = Vector2(1112, 664)
+
+[node name="Tip" type="Marker2D" parent="Baton" unique_id=2079619633]
+position = Vector2(795, 219)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=812568550]
+stream = ExtResource("3_1bvp3")
+
+[node name="BeatTimer" type="Timer" parent="." unique_id=1331392229]
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=746611805]
+
+[node name="InfoLabel" type="Label" parent="UI" unique_id=534237397]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="MessageLabel" type="Label" parent="UI" unique_id=645452560]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="RestartButton" type="Button" parent="UI" unique_id=694320003]
+offset_right = 40.0
+offset_bottom = 23.0
